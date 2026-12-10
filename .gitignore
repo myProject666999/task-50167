@@ -4,3 +4,9 @@
 *.key
 secrets/
 *.token
+
+# Go build/test artifacts
+/cborverify
+*.test
+coverage.out
+test/oracle/oracle-check
